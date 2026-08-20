@@ -62,12 +62,12 @@ Understanding the determinants of overcrowding behaviour is challenging due to t
 
 (with [Simona Risteska](https://risteskasimona.github.io))
 
-We recover a non-fundamental source of disagreement, tied to when each manager first bought a stock, and use it to settle three open questions: why investors trade against each other, why disagreement raises volatility without news, and when disagreement is priced.
+We invert mutual-fund portfolios to recover managers' perceived expected returns and trace a large non-fundamental component of disagreement to the timing of each manager's first purchase of a stock. The dispersion of those first impressions is the largest component of professional disagreement that we measure, at eight times the dispersion in analyst forecasts. The first-impression effect follows managers across funds. Managers whose first impressions differ more trade more against one another, especially around earnings announcements, when they are responding to the same public news.
 
 <details>
 <summary>Abstract</summary>
 <div style="text-align: justify">
-How much mutual fund managers disagree about a stock depends in large part on when each of them first purchased it. We invert their holdings into perceived expected returns: a manager's belief anchors to the return earned at her first purchase. Because they buy the same stock at different times, this first impression is the largest measured component of cross-manager disagreement, explaining about a tenth of its cross-sectional variation, an order of magnitude more than analyst-forecast dispersion. The disagreement is non-fundamental: it forecasts future volatility but not earnings surprises, while analyst dispersion does the reverse. It drives trading volume, as managers trade against one another; where short-sale constraints bind it is priced, the most disagreed-upon stocks underperforming by roughly ten percent a year.
+What generates disagreement among sophisticated investors? We invert mutual fund portfolios to recover managers' perceived stock-level expected returns and find that their disagreement about a stock depends in large part on when each of them first purchased it. Returns around managers' first purchases leave impressions that follow them across funds. Their dispersion is the largest measured component of disagreement among managers, explaining 10% of its variation and eight times as much as analyst-forecast dispersion. Predetermined first impression dispersion predicts offsetting trade and more turnover around the same public earnings announcement, consistent with models in which disagreement sustains trade.
 </div>
 </details>
 
