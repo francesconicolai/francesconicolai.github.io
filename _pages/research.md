@@ -8,19 +8,6 @@ description: "Research on the shape of the stochastic discount factor and distri
 {% include base_path %}
 
 ## Working Papers
-### [The Shape of the Pricing Kernel](https://francesconicolai.github.io/papers/Shape_Pricing_Kernel.pdf)
-
-The Hansen-Jagannathan bound assumes that some traded portfolio can be perfectly negatively correlated with the SDF. A necessary and sufficient distributional bound removes this assumption and rejects rare-disaster, intermediary, and loss-aversion calibrations that pass both the Hansen-Jagannathan and entropy bounds.
-
-<details>
-<summary>Abstract</summary>
-<div style="text-align: justify">
-The Hansen and Jagannathan (1991) bound relies on the Cauchy-Schwarz inequality and assumes that a traded portfolio can achieve a correlation of -1 with the stochastic discount factor (SDF). Perfect negative correlation is impossible whenever the SDF and traded returns belong to different location-scale families, including rare-disaster SDFs, kinked intermediary or disappointment-aversion SDFs, and lognormal pairs. We derive a sharp distributional bound that characterizes when a candidate marginal SDF distribution G can price a cross-section of payoffs under some joint distribution of (m, x), and we construct the traded portfolios that expose pricing failures. On the Jensen, Kelly, and Pedersen (2023) cross-section of 14 US equity factors (890 months, 1951-2025), a defensive long-short portfolio selected strictly before 1989 exposes a 10.56 basis-point monthly pricing error (95% block-bootstrap interval [7.92, 13.69] bp) in a Barro (2006) rare-disaster marginal (gamma = 5) over the following 37 years, and removing the full-sample violation via one unobserved disaster requires a -13.1% single-month loss (-9.6% out-of-sample) on a portfolio with historical monthly volatility of 0.23% (0.30% out-of-sample). On Kenneth French six-factor data, a simple two-point SDF clears both nonnegative HJ and Backus, Chernov, and Zin (2014) entropy while still producing a 3.89 bp pricing error on the equal-weighted portfolio, establishing in-sample discrimination beyond both conventional screens (though 12-month block-bootstrap intervals on the incremental gap include zero).
-</div>
-</details>
-
-[Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md) | [Replication package](https://github.com/francesconicolai/shape-of-the-pricing-kernel)
-
 ### [How Big Can Mechanical Rebalancing Get?](https://papers.ssrn.com/abstract=6328819)
 
 (with [Simona Risteska](https://risteskasimona.github.io))
@@ -83,6 +70,19 @@ We invert mutual-fund portfolios to recover managers' perceived expected returns
 What generates disagreement among sophisticated investors? We invert mutual fund portfolios to recover managers' perceived stock-level expected returns and find that their disagreement about a stock depends in large part on when each of them first purchased it. Returns around managers' first purchases leave impressions that follow them across funds. Their dispersion is the largest measured component of disagreement among managers, explaining 10% of its variation and eight times as much as analyst-forecast dispersion. Predetermined first impression dispersion predicts offsetting trade and more turnover around the same public earnings announcement, consistent with models in which disagreement sustains trade.
 </div>
 </details>
+
+### [The Shape of the Pricing Kernel](https://francesconicolai.github.io/papers/Shape_Pricing_Kernel.pdf)
+
+The Hansen-Jagannathan bound assumes that some traded portfolio can be perfectly negatively correlated with the SDF. A necessary and sufficient distributional bound removes this assumption and rejects rare-disaster, intermediary, and loss-aversion calibrations that pass both the Hansen-Jagannathan and entropy bounds.
+
+<details>
+<summary>Abstract</summary>
+<div style="text-align: justify">
+The Hansen and Jagannathan (1991) bound relies on the Cauchy-Schwarz inequality and assumes that a traded portfolio can achieve a correlation of -1 with the stochastic discount factor (SDF). Perfect negative correlation is impossible whenever the SDF and traded returns belong to different location-scale families, including rare-disaster SDFs, kinked intermediary or disappointment-aversion SDFs, and lognormal pairs. We derive a sharp distributional bound that characterizes when a candidate marginal SDF distribution G can price a cross-section of payoffs under some joint distribution of (m, x), and we construct the traded portfolios that expose pricing failures. On the Jensen, Kelly, and Pedersen (2023) cross-section of 14 US equity factors (890 months, 1951-2025), a defensive long-short portfolio selected strictly before 1989 exposes a 10.56 basis-point monthly pricing error (95% block-bootstrap interval [7.92, 13.69] bp) in a Barro (2006) rare-disaster marginal (gamma = 5) over the following 37 years, and removing the full-sample violation via one unobserved disaster requires a -13.1% single-month loss (-9.6% out-of-sample) on a portfolio with historical monthly volatility of 0.23% (0.30% out-of-sample). On Kenneth French six-factor data, a simple two-point SDF clears both nonnegative HJ and Backus, Chernov, and Zin (2014) entropy while still producing a 3.89 bp pricing error on the equal-weighted portfolio, establishing in-sample discrimination beyond both conventional screens (though 12-month block-bootstrap intervals on the incremental gap include zero).
+</div>
+</details>
+
+[Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md) | [Replication package](https://github.com/francesconicolai/shape-of-the-pricing-kernel)
 
 ## Work in Progress
 
