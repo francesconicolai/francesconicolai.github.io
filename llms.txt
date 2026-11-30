@@ -12,6 +12,7 @@
 - [How Big Can Mechanical Rebalancing Get?](https://francesconicolai.github.io/papers/Optimal_attacks.pdf): Implementable capacity test for mechanical rebalancing, applied to volatility-controlled indices
 
 ## Additional PDFs
+- [The Shape of the Pricing Kernel](https://francesconicolai.github.io/papers/Shape_Pricing_Kernel.pdf): Necessary and sufficient distributional bound on the SDF that sharpens Hansen-Jagannathan; tests rare-disaster, intermediary, and loss-aversion models on the JKP factor cross-section
 - [Contagion in the Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP.pdf): CLO constraints, forced sales, and transmission to borrowing costs
 - [Appendix for Contagion in the Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP_Appendix.pdf): Appendix
 - [CV PDF](https://francesconicolai.github.io/CV/CVFrancesco-Nicolai.pdf): Curriculum vitae
