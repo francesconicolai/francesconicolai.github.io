@@ -82,7 +82,7 @@ The Hansen and Jagannathan (1991) bound relies on the Cauchy-Schwarz inequality 
 </div>
 </details>
 
-[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382) | [Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md) | [Replication package](https://github.com/francesconicolai/shape-of-the-pricing-kernel)
+[Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md) \| [Replication package](https://github.com/francesconicolai/shape-of-the-pricing-kernel)
 
 ## Work in Progress
 
