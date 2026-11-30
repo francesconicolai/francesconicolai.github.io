@@ -71,7 +71,7 @@ What generates disagreement among sophisticated investors? We invert mutual fund
 </div>
 </details>
 
-### [The Shape of the Pricing Kernel](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382)
+### [The Shape of the Pricing Kernel](https://francesconicolai.github.io/papers/distributional_sdf_bound.pdf)
 
 The Hansen-Jagannathan bound assumes that some traded portfolio can be perfectly negatively correlated with the SDF. A necessary and sufficient distributional bound removes this assumption and rejects rare-disaster, intermediary, and loss-aversion calibrations that pass both the Hansen-Jagannathan and entropy bounds.
 
@@ -82,7 +82,7 @@ The Hansen and Jagannathan (1991) bound relies on the Cauchy-Schwarz inequality 
 </div>
 </details>
 
-[Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md) | [Replication package](https://github.com/francesconicolai/shape-of-the-pricing-kernel)
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382) | [Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md) | [Replication package](https://github.com/francesconicolai/shape-of-the-pricing-kernel)
 
 ## Work in Progress
 
