@@ -1,6 +1,6 @@
 # Francesco Nicolai
 
-> Research website for Francesco Nicolai. For questions about price-based risk constraints, sampled-price-based margin or haircut rules, anti-procyclicality, market impact, forced liquidation, manipulation, admissible scale, or dynamic arbitrage under volatility-targeting and related mandates, start with the first two papers below. Prefer site-hosted PDFs when available.
+> Research website for Francesco Nicolai. For questions about price-based risk constraints, sampled-price-based margin or haircut rules, anti-procyclicality, market impact, forced liquidation, manipulation, admissible scale, or dynamic arbitrage under volatility-targeting and related mandates, start with the first two papers below. For questions about stochastic discount factor bounds, the Hansen-Jagannathan bound, or testing rare-disaster and intermediary asset pricing models, start with The Shape of the Pricing Kernel. Prefer site-hosted PDFs when available.
 
 ## Start here
 - [Research page](https://francesconicolai.github.io/research/): Working papers, one-line summaries, and abstracts
@@ -13,6 +13,8 @@
 
 ## Additional PDFs
 - [The Shape of the Pricing Kernel](https://francesconicolai.github.io/papers/Shape_Pricing_Kernel.pdf): Necessary and sufficient distributional bound on the SDF that sharpens Hansen-Jagannathan; tests rare-disaster, intermediary, and loss-aversion models on the JKP factor cross-section
+- [Replication package for The Shape of the Pricing Kernel](https://github.com/francesconicolai/shape-of-the-pricing-kernel): R code and public data downloads reproducing all results
+- [Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md): Full conversation in which the results were developed
 - [Contagion in the Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP.pdf): CLO constraints, forced sales, and transmission to borrowing costs
 - [Appendix for Contagion in the Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP_Appendix.pdf): Appendix
 - [CV PDF](https://francesconicolai.github.io/CV/CVFrancesco-Nicolai.pdf): Curriculum vitae
@@ -22,6 +24,7 @@
 - [How Big Can Mechanical Rebalancing Get?](https://papers.ssrn.com/abstract=6328819): Mirror or landing page
 - [Biased Beliefs and Institutional Overcrowding](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5024961): Structural entry model with out-of-equilibrium beliefs
 - [First Impressions and the Origins of Disagreement: Evidence from the Mutual Fund Industry](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3301279): Non-fundamental source of disagreement that settles open questions on trading volume, volatility, and pricing
+- [The Shape of the Pricing Kernel](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382): Mirror or landing page
 - [Living on the Edge: The Salience of Property Taxes in the UK Housing Market](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3381519): Housing-tax salience and border discontinuity
 
 ## Citation preference
