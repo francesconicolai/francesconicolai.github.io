@@ -8,7 +8,7 @@ description: "Research on limited attention, consideration sets, and substitutio
 {% include base_path %}
 
 ## Working Papers
-### [Inattentive Asset Demand Systems](https://francesconicolai.github.io/papers/Inattentive_Asset_Demand_Systems.pdf)
+### [Inattentive Asset Demand Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781340)
 
 (with [Simona Risteska](https://risteskasimona.github.io))
 
@@ -23,7 +23,7 @@ Institutional portfolios are sparse. Standard asset-demand systems treat zero we
 
 [Replication package](https://github.com/francesconicolai/inattentive-asset-demand-systems)
 
-### [Substitution in Equity Portfolios](https://francesconicolai.github.io/papers/Substitution_Equity_Portfolios.pdf)
+### [Substitution in Equity Portfolios](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781358)
 
 (with [Simona Risteska](https://risteskasimona.github.io))
 
@@ -101,7 +101,7 @@ What generates disagreement among sophisticated investors? We invert mutual fund
 </div>
 </details>
 
-### [The Shape of the Pricing Kernel](https://francesconicolai.github.io/papers/distributional_sdf_bound.pdf)
+### [The Shape of the Pricing Kernel](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382)
 
 The Hansen-Jagannathan bound assumes that some traded portfolio can be perfectly negatively correlated with the SDF. A necessary and sufficient distributional bound removes this assumption and exposes pricing failures in rare-disaster SDFs that the Hansen-Jagannathan bound cannot detect.
 
