@@ -12,7 +12,7 @@ description: "Research on limited attention, consideration sets, and substitutio
 
 (with [Simona Risteska](https://risteskasimona.github.io))
 
-Fund managers consider only a small part of the market: each quarter they review about 14% of their holdings and screen about 10% of unheld peer stocks. Separating this attention stage from position sizing removes apparent upward-sloping demand and extreme switching costs, and implies price multipliers that rise from 1.6 at one quarter to 3.0 in the long run.
+Institutional portfolios are sparse and sticky because managers have limited attention, reviewing 14% of holdings and screening 10% of unheld peers quarterly. Modelling attention eliminates upward-sloping demand and extreme switching costs, explains 37% of S&P 500 inclusion returns, and makes stock price multipliers rise from 1.6 to 3.0 across horizons.
 
 <details>
 <summary>Abstract</summary>
@@ -27,7 +27,7 @@ Institutional portfolios are sparse. Standard asset-demand systems treat zero we
 
 (with [Simona Risteska](https://risteskasimona.github.io))
 
-When an all-cash takeover removes a stock from their portfolios, institutional investors scale their remaining holdings proportionally, with no tilt toward correlated, bad-state, macro-hedging, or same-country peers. Two-thirds of the redeployed cash goes to new purchases or avoided sales, drawn from style and country mandates, as funds keep a fixed number of portfolio slots.
+Around US and global all-cash takeovers, institutional investors scale continuing holdings proportionally under logit independence of irrelevant alternatives, showing zero tilt toward correlated, bad-state, macro-hedging, or same-country peers. Funds put two-thirds of redeployed equity dollars into new buys and avoided exits to refill a fixed number of portfolio slots from style and country mandates, leaving logit accurate on held weights and placing segmentation at stock selection.
 
 <details>
 <summary>Abstract</summary>
