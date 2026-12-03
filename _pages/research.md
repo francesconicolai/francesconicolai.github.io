@@ -21,6 +21,8 @@ Institutional portfolios are sparse. Standard asset-demand systems treat zero we
 </div>
 </details>
 
+[Replication package](https://github.com/francesconicolai/inattentive-asset-demand-systems)
+
 ### [Substitution in Equity Portfolios](https://francesconicolai.github.io/papers/Substitution_Equity_Portfolios.pdf)
 
 (with [Simona Risteska](https://risteskasimona.github.io))
