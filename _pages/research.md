@@ -3,11 +3,24 @@ layout: archive
 title: "Research"
 permalink: /research/
 author_profile: true
-description: "Research on the shape of the stochastic discount factor and distributional bounds on the pricing kernel; margin, haircuts, leverage limits, volatility targeting, and other price-based risk constraints; market impact, forced liquidation, dynamic arbitrage and manipulation; institutional investors in leveraged loans and CLOs; and housing-market search and salience."
+description: "Research on substitution in institutional equity portfolios and asset demand systems; the shape of the stochastic discount factor and distributional bounds on the pricing kernel; margin, haircuts, leverage limits, volatility targeting, and other price-based risk constraints; market impact, forced liquidation, dynamic arbitrage and manipulation; institutional investors in leveraged loans and CLOs; and housing-market search and salience."
 ---
 {% include base_path %}
 
 ## Working Papers
+### [Substitution in Equity Portfolios](https://francesconicolai.github.io/papers/Substitution_Equity_Portfolios.pdf)
+
+(with [Simona Risteska](https://risteskasimona.github.io))
+
+When an all-cash takeover removes a stock from their portfolios, institutional investors scale their remaining holdings proportionally, with no tilt toward correlated, bad-state, macro-hedging, or same-country peers. Two-thirds of the redeployed cash goes to new purchases or avoided sales, drawn from style and country mandates, as funds keep a fixed number of portfolio slots.
+
+<details>
+<summary>Abstract</summary>
+<div style="text-align: justify">
+Contrary to standard portfolio choice models, institutional equity investors do not hedge risk when substituting across stocks in their portfolios. In a comprehensive sample of US and global all-cash takeovers across six institutional datasets, investors scale existing holdings proportionally with no tilt toward correlated, bad-state, macro-hedging, or same-country and currency peers. At the extensive margin, 65% of equity redeployment goes to new purchases or avoided sales, and funds keep a constant number of stocks in their portfolios chosen from style and country mandates. For asset demand systems, mandates and finite portfolio slots govern stock selection, while logit weights closely approximate held positions.
+</div>
+</details>
+
 ### [How Big Can Mechanical Rebalancing Get?](https://papers.ssrn.com/abstract=6328819)
 
 (with [Simona Risteska](https://risteskasimona.github.io))
@@ -98,13 +111,6 @@ A London-borough border discontinuity shows deferred property taxes are weakly c
 Taxes that happen concurrently with the purchase are more salient than deferred taxes. Using a sharp geographical discontinuity between London Boroughs, we show that the incidence of property taxes deferred to the future is too small compared to the incidence of stamp duty taxes happening at the moment of buying the property. The difference in incidence implies very large discount rates that cannot be easily rationalized even after accounting for liquidity constraints. The lack of salience at the moment of purchase implies that the burden of the tax will be borne in the future to meet the budget constraint. This implies that there is an optimal tax mix, even though one of the two taxes is more distortionary than the other.
 </div>
 </details>
-
-### [Investment Mandates](https://francesconicolai.github.io/research/)
-
-(with [Simona Risteska](https://risteskasimona.github.io))
-
-
-
 
 ### [Explaining Search Patterns in the Residential Housing Market](https://francesconicolai.github.io/research/)
 
