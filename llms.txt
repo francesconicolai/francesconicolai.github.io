@@ -13,6 +13,7 @@
 
 ## Additional PDFs
 - [Substitution in Equity Portfolios](https://francesconicolai.github.io/papers/Substitution_Equity_Portfolios.pdf): All-cash takeovers as stock removals; institutional investors scale continuing holdings proportionally (logit IIA, no covariance hedging) while two-thirds of redeployment goes to new buys and avoided sales drawn from style and country mandates
+- [Replication package for Substitution in Equity Portfolios](https://github.com/francesconicolai/substitution-in-equity-portfolios): Code reproducing all results; licensed holdings and deal data (CRSP, SDC, LSEG, FactSet, CSMAR) are not redistributed
 - [The Shape of the Pricing Kernel](https://francesconicolai.github.io/papers/Shape_Pricing_Kernel.pdf): Necessary and sufficient distributional bound on the SDF that sharpens Hansen-Jagannathan; tests rare-disaster, intermediary, and loss-aversion models on the JKP factor cross-section
 - [Replication package for The Shape of the Pricing Kernel](https://github.com/francesconicolai/shape-of-the-pricing-kernel): R code and public data downloads reproducing all results
 - [Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md): Full conversation in which the results were developed

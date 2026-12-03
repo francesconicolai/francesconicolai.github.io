@@ -21,6 +21,8 @@ Contrary to standard portfolio choice models, institutional equity investors do 
 </div>
 </details>
 
+[Replication package](https://github.com/francesconicolai/substitution-in-equity-portfolios)
+
 ### [How Big Can Mechanical Rebalancing Get?](https://papers.ssrn.com/abstract=6328819)
 
 (with [Simona Risteska](https://risteskasimona.github.io))
