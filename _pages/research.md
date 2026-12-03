@@ -3,11 +3,24 @@ layout: archive
 title: "Research"
 permalink: /research/
 author_profile: true
-description: "Research on substitution in institutional equity portfolios and asset demand systems; the shape of the stochastic discount factor and distributional bounds on the pricing kernel; margin, haircuts, leverage limits, volatility targeting, and other price-based risk constraints; market impact, forced liquidation, dynamic arbitrage and manipulation; institutional investors in leveraged loans and CLOs; and housing-market search and salience."
+description: "Research on limited attention, consideration sets, and substitution in institutional equity portfolios and asset demand systems; the shape of the stochastic discount factor and distributional bounds on the pricing kernel; margin, haircuts, leverage limits, volatility targeting, and other price-based risk constraints; market impact, forced liquidation, dynamic arbitrage and manipulation; institutional investors in leveraged loans and CLOs; and housing-market search and salience."
 ---
 {% include base_path %}
 
 ## Working Papers
+### [Inattentive Asset Demand Systems](https://francesconicolai.github.io/papers/Inattentive_Asset_Demand_Systems.pdf)
+
+(with [Simona Risteska](https://risteskasimona.github.io))
+
+Fund managers consider only a small part of the market: each quarter they review about 14% of their holdings and screen about 10% of unheld peer stocks. Separating this attention stage from position sizing removes apparent upward-sloping demand and extreme switching costs, and implies price multipliers that rise from 1.6 at one quarter to 3.0 in the long run.
+
+<details>
+<summary>Abstract</summary>
+<div style="text-align: justify">
+Institutional portfolios are sparse. Standard asset-demand systems treat zero weights as the result of full-consideration short-sale constraints. We devise model-free tests based on the symmetry of cross-price elasticities and on replacement purchases after delistings of vanishingly small positions to evaluate workhorse portfolio choice models. We reject standard full-consideration models and show that a two-stage limited-attention model fits mutual fund and 13F holdings data. The estimated model solves two puzzles in the demand-based asset pricing literature, eliminating apparent upward-sloping demand and extreme implied switching costs. We document limited attention across most institutional investors, except arbitrageurs. Using the estimated model, we show how shocks affect investors' consideration across horizons and decompose the index inclusion premium into a part explained by increased attention and a residual due to exogenous supply.
+</div>
+</details>
+
 ### [Substitution in Equity Portfolios](https://francesconicolai.github.io/papers/Substitution_Equity_Portfolios.pdf)
 
 (with [Simona Risteska](https://risteskasimona.github.io))
