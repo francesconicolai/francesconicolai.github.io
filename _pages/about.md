@@ -14,9 +14,9 @@ I am an Assistant Professor in Finance at BI Norwegian Business School in Oslo.
 
 ## Selected Research
 
+- [Inattentive Asset Demand Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781340)
+- [Substitution in Equity Portfolios](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781358)
 - [How Big Can Mechanical Rebalancing Get?](https://papers.ssrn.com/abstract=6328819)
-- [First Impressions and the Origins of Disagreement: Evidence from the Mutual Fund Industry](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3301279)
-- [Biased Beliefs and Institutional Overcrowding](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5024961)
 
 [See all research &rarr;](/research/)
 
