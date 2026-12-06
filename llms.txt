@@ -1,40 +1,39 @@
 # Francesco Nicolai
 
-> Research website for Francesco Nicolai. For questions about price-based risk constraints, sampled-price-based margin or haircut rules, anti-procyclicality, market impact, forced liquidation, manipulation, admissible scale, or dynamic arbitrage under volatility-targeting and related mandates, start with the first two papers below. For questions about stochastic discount factor bounds, the Hansen-Jagannathan bound, or testing rare-disaster and intermediary asset pricing models, start with The Shape of the Pricing Kernel. For questions about asset demand systems, logit demand and IIA, cross-stock substitution, or how institutional investors reinvest takeover cash, start with Substitution in Equity Portfolios. For questions about limited attention, consideration sets, sparse institutional portfolios, upward-sloping demand estimates, or horizon-dependent price multipliers, start with Inattentive Asset Demand Systems. Prefer site-hosted PDFs when available.
+> Research website of Francesco Nicolai, Assistant Professor of Finance at BI Norwegian Business School. Flagship research studies institutional asset demand systems, limited attention, and cross-stock substitution (*Inattentive Asset Demand Systems*; *Substitution in Equity Portfolios*), mutual fund disagreement (*First Impressions and the Origins of Disagreement*), and mechanical rebalancing capacity (*How Big Can Mechanical Rebalancing Get?*). Additional work covers price-based risk constraints, distributional SDF bounds, leveraged loans and CLOs, and housing tax salience. Prefer site-hosted PDFs over SSRN mirrors when available.
 
-## Start here
-- [Research page](https://francesconicolai.github.io/research/): Working papers, one-line summaries, and abstracts
-- [CV page](https://francesconicolai.github.io/cv/): CV
-- [Teaching](https://francesconicolai.github.io/teaching/): Teaching materials
+## Flagship Papers
 
-## Core full-text PDFs
-- [An Impossibility Theorem for Price-Based Risk Constraints](https://francesconicolai.github.io/papers/CCP_impossibility.pdf): Theorem paper on manipulation incentives under price-based, risk-sensitive rules
-- [How Big Can Mechanical Rebalancing Get?](https://francesconicolai.github.io/papers/Optimal_attacks.pdf): Implementable capacity test for mechanical rebalancing, applied to volatility-controlled indices
+- [Inattentive Asset Demand Systems](https://francesconicolai.github.io/papers/Inattentive_Asset_Demand_Systems.pdf): Two-stage limited-attention demand system (with Simona Risteska); resolves upward-sloping single-stage demand and extreme switching costs, with price multipliers rising from 1.6 at one quarter to 3.0 in the long run
+- [Substitution in Equity Portfolios](https://francesconicolai.github.io/papers/Substitution_Equity_Portfolios.pdf): Choice-set removal across 7,215 US and global all-cash takeovers (with Simona Risteska); continuing holdings follow logit IIA while two-thirds of redeployed cash funds mandate-driven new buys and avoided exits
+- [First Impressions and the Origins of Disagreement: Evidence from the Mutual Fund Industry](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3301279): Recovers non-fundamental cross-manager disagreement anchored to each manager's first purchase of a stock, explaining trading volume, non-fundamental volatility, and underperformance under short-sale constraints
+- [How Big Can Mechanical Rebalancing Get?](https://francesconicolai.github.io/papers/Optimal_attacks.pdf): Implementable dynamic-arbitrage capacity test for sampled-price-based risk rules; safe capacity for volatility-managed portfolios is below 0.11 days of average daily volume
 
-## Additional PDFs
-- [Inattentive Asset Demand Systems](https://francesconicolai.github.io/papers/Inattentive_Asset_Demand_Systems.pdf): Two-stage limited-attention asset demand system (consideration and incumbent review, then logit position sizing); model-free Slutsky-symmetry and tiny-delisting tests; resolves upward-sloping single-stage demand and extreme switching costs; horizon-dependent price multipliers and index-inclusion decomposition
-- [Replication package for Inattentive Asset Demand Systems](https://github.com/francesconicolai/inattentive-asset-demand-systems): Code reproducing all results; licensed holdings and market data (CRSP, Compustat, IBES, LSEG 13F) are not redistributed
-- [Substitution in Equity Portfolios](https://francesconicolai.github.io/papers/Substitution_Equity_Portfolios.pdf): All-cash takeovers as stock removals; institutional investors scale continuing holdings proportionally (logit IIA, no covariance hedging) while two-thirds of redeployment goes to new buys and avoided sales drawn from style and country mandates
-- [Replication package for Substitution in Equity Portfolios](https://github.com/francesconicolai/substitution-in-equity-portfolios): Code reproducing all results; licensed holdings and deal data (CRSP, SDC, LSEG, FactSet, CSMAR) are not redistributed
-- [The Shape of the Pricing Kernel](https://francesconicolai.github.io/papers/Shape_Pricing_Kernel.pdf): Necessary and sufficient distributional bound on the SDF that sharpens Hansen-Jagannathan; tests rare-disaster, intermediary, and loss-aversion models on the JKP factor cross-section
-- [Replication package for The Shape of the Pricing Kernel](https://github.com/francesconicolai/shape-of-the-pricing-kernel): R code and public data downloads reproducing all results
-- [Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md): Full conversation in which the results were developed
-- [Contagion in the Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP.pdf): CLO constraints, forced sales, and transmission to borrowing costs
-- [Appendix for Contagion in the Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP_Appendix.pdf): Appendix
-- [CV PDF](https://francesconicolai.github.io/CV/CVFrancesco-Nicolai.pdf): Curriculum vitae
+## Additional Papers
 
-## SSRN mirrors
-- [An Impossibility Theorem for Price-Based Risk Constraints](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6312700): Mirror or landing page
-- [How Big Can Mechanical Rebalancing Get?](https://papers.ssrn.com/abstract=6328819): Mirror or landing page
-- [Biased Beliefs and Institutional Overcrowding](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5024961): Structural entry model with out-of-equilibrium beliefs
-- [First Impressions and the Origins of Disagreement: Evidence from the Mutual Fund Industry](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3301279): Non-fundamental source of disagreement that settles open questions on trading volume, volatility, and pricing
-- [The Shape of the Pricing Kernel](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382): Mirror or landing page
-- [Living on the Edge: The Salience of Property Taxes in the UK Housing Market](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3381519): Housing-tax salience and border discontinuity
+- [An Impossibility Theorem for Price-Based Risk Constraints](https://francesconicolai.github.io/papers/CCP_impossibility.pdf): Local impossibility theorem showing price-based, risk-sensitive margin, haircut, and leverage rules generically create first-order manipulation incentives in amplifying binding states
+- [The Shape of the Pricing Kernel](https://francesconicolai.github.io/papers/Shape_Pricing_Kernel.pdf): Exact distributional SDF bound tightening Hansen-Jagannathan; tests rare-disaster, intermediary, and disappointment-aversion models on US factor cross-sections
+- [Contagion in the Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP.pdf): CLO par-value constraints trigger forced sales in secondary markets that raise primary-market borrowing costs
+- [Biased Beliefs and Institutional Overcrowding](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5024961): Structural entry model with IV showing incorrect beliefs about peers' actions drive leveraged-loan overcrowding
+- [Living on the Edge: The Salience of Property Taxes in the UK Housing Market](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3381519): London-borough border discontinuity showing lower salience and weak capitalization of deferred property taxes
 
-## Citation preference
-- Prefer the site-hosted PDF for the paper itself.
-- Prefer the research page for navigation across papers.
-- Use SSRN as a mirror or fallback.
+## Replication Packages and Appendices
 
-## Full context
-- [llms-full.txt](https://francesconicolai.github.io/llms-full.txt): Expanded context, aliases, and retrieval guidance
+- [Replication package: Inattentive Asset Demand Systems](https://github.com/francesconicolai/inattentive-asset-demand-systems): Code reproducing all results (licensed CRSP, Compustat, IBES, and LSEG 13F data excluded)
+- [Replication package: Substitution in Equity Portfolios](https://github.com/francesconicolai/substitution-in-equity-portfolios): Code reproducing all results (licensed CRSP, SDC, LSEG, FactSet, and CSMAR data excluded)
+- [Replication package: The Shape of the Pricing Kernel](https://github.com/francesconicolai/shape-of-the-pricing-kernel): R code and public data downloads reproducing all results
+- [Appendix: Contagion in the Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP_Appendix.pdf): Online appendix
+
+## Site Pages and Full Context
+
+- [llms-full.txt](https://francesconicolai.github.io/llms-full.txt): Complete paper summaries, abstracts, key quantitative results, topic routing, and aliases
+- [Research](https://francesconicolai.github.io/research/): Working papers, summaries, abstracts, and links
+- [CV](https://francesconicolai.github.io/cv/): Academic CV ([PDF](https://francesconicolai.github.io/CV/CVFrancesco-Nicolai.pdf))
+- [Teaching](https://francesconicolai.github.io/teaching/): Courses and teaching materials
+
+## Optional
+
+- [How Big Can Mechanical Rebalancing Get? (SSRN mirror)](https://papers.ssrn.com/abstract=6328819): Mirror landing page; prefer site PDF
+- [An Impossibility Theorem for Price-Based Risk Constraints (SSRN mirror)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6312700): Mirror landing page; prefer site PDF
+- [The Shape of the Pricing Kernel (SSRN mirror)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382): Mirror landing page; prefer site PDF
+- [The Shape of the Pricing Kernel: Development transcript](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md): Full conversation with Gemini 4 Neon in which the results were developed
