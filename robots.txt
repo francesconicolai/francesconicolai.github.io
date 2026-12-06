@@ -1,23 +1,45 @@
 User-agent: *
 Allow: /
-Allow: /*.pdf
+
+# OpenAI (ChatGPT Search & training)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
 
 User-agent: GPTBot
 Allow: /
 
-User-agent: anthropic-ai
+# Anthropic (Claude Search & retrieval)
+User-agent: ClaudeBot
 Allow: /
 
-User-agent: Claude-Web
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google & Apple
+User-agent: Googlebot
 Allow: /
 
 User-agent: Google-Extended
 Allow: /
 
-User-agent: CCBot
+User-agent: Applebot-Extended
 Allow: /
 
-User-agent: OmgiliBot
+# Common Crawl
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://francesconicolai.github.io/sitemap.xml
