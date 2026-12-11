@@ -97,9 +97,11 @@ We invert mutual-fund portfolios to recover managers' perceived expected returns
 <details>
 <summary>Abstract</summary>
 <div style="text-align: justify">
-What generates disagreement among sophisticated investors? We invert mutual fund portfolios to recover managers' perceived stock-level expected returns and find that their disagreement about a stock depends in large part on when each of them first purchased it. Returns around managers' first purchases leave impressions that follow them across funds. Their dispersion is the largest measured component of disagreement among managers, explaining 10% of its variation and eight times as much as analyst-forecast dispersion. Predetermined first impression dispersion predicts offsetting trade and more turnover around the same public earnings announcement, consistent with models in which disagreement sustains trade.
+What generates disagreement among sophisticated investors? We invert mutual-fund portfolios to recover managers' stock-level expected returns and find that disagreement about a stock traces in large part to when each manager first purchased it. Managers anchor heterogeneously on the returns they experienced after their first purchase, and these anchors move with the manager when she changes funds. Dispersion in these first impressions alone explains 14.5% of within-quarter belief dispersion and 18 times as much within-stock variation as analyst-forecast dispersion. Sell-side analysts display the same behaviour in their twelve-month price targets, pointing to a general human trait among financial professionals. We also show that first-impression dispersion predicts offsetting trade among managers and higher turnover around earnings announcements, while belief dispersion forecasts higher non-fundamental return volatility.
 </div>
 </details>
+
+[Replication package](https://github.com/francesconicolai/first-impressions-disagreement)
 
 ### [The Shape of the Pricing Kernel](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382)
 
