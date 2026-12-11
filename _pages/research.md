@@ -118,7 +118,7 @@ The Hansen-Jagannathan bound is tight only when a traded portfolio can attain a 
 
 ## Work in Progress
 
-###[Do House Prices Measure Housing Services?]
+### [Do House Prices Measure Housing Services?](https://francesconicolai.github.io/research/)
 
 (with [Simona Risteska](https://risteskasimona.github.io))
 
