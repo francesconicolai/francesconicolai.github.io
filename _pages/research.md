@@ -129,6 +129,8 @@ No.
 </div>
 </details>
 
+[Replication package](https://github.com/francesconicolai/do-house-prices-measure-housing-services)
+
 
 ### [Living on the Edge: the Salience of Property Taxes in the UK Housing Market](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3381519)
 
