@@ -21,7 +21,7 @@ description: "Research on institutional portfolios, investor beliefs, market str
 
 *With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
 
-We estimate that institutional investors review just 14% of their holdings each quarter. Accounting for limited attention resolves the puzzle of apparent upward-sloping demand.
+Institutional investors review just 14% of their holdings each quarter. This inelasticity at the extensive margin helps explain puzzles in the literature on demand based asset pricing. We provide ways to non-parametrically and parametrically estimate inattentive asset demand systems.
 
 <details>
 <summary>Abstract</summary>
