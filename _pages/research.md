@@ -3,16 +3,25 @@ layout: archive
 title: "Research"
 permalink: /research/
 author_profile: true
-description: "Research on limited attention, consideration sets, and substitution in institutional equity portfolios and asset demand systems; the shape of the stochastic discount factor and distributional bounds on the pricing kernel; margin, haircuts, leverage limits, volatility targeting, and other price-based risk constraints; market impact, forced liquidation, dynamic arbitrage and manipulation; institutional investors in leveraged loans and CLOs; and housing-market search and salience."
+description: "Research on institutional portfolios, investor beliefs, market structure, asset pricing and housing."
 ---
 {% include base_path %}
 
-## Working Papers
+<style>
+.archive h3 { margin-top: 1.85em; margin-bottom: .35em; }
+.archive h2 { margin-top: 2em; padding-bottom: .35em; border-bottom: 1px solid #dbe2ea; }
+.archive details { margin-bottom: .6em; }
+.archive summary { cursor: pointer; color: #193956; }
+.archive details[open] summary { margin-bottom: .6em; }
+</style>
+
+## Institutional Portfolios and Asset Demand
+
 ### [Inattentive Asset Demand Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781340)
 
-(with [Simona Risteska](https://risteskasimona.github.io))
+*With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
 
-Institutional portfolios are sparse and sticky because managers have limited attention, reviewing 14% of holdings and screening 10% of unheld peers quarterly. Modelling attention eliminates upward-sloping demand and extreme switching costs, explains 37% of S&P 500 inclusion returns, and makes stock price multipliers rise from 1.6 to 3.0 across horizons.
+We estimate that institutional investors review just 14% of their holdings each quarter. Accounting for limited attention resolves the puzzle of apparent upward-sloping demand.
 
 <details>
 <summary>Abstract</summary>
@@ -21,13 +30,13 @@ Institutional portfolios are sparse. Standard asset-demand systems treat zero we
 </div>
 </details>
 
-[Replication package](https://github.com/francesconicolai/inattentive-asset-demand-systems)
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781340) &nbsp; &middot; &nbsp; [Replication](https://github.com/francesconicolai/inattentive-asset-demand-systems)
 
 ### [Substitution in Equity Portfolios](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781358)
 
-(with [Simona Risteska](https://risteskasimona.github.io))
+*With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
 
-Around US and global all-cash takeovers, institutional investors scale continuing holdings proportionally under logit independence of irrelevant alternatives, showing zero tilt toward correlated, bad-state, macro-hedging, or same-country peers. Funds put two-thirds of redeployed equity dollars into new buys and avoided exits to refill a fixed number of portfolio slots from style and country mandates, leaving logit accurate on held weights and placing segmentation at stock selection.
+When a takeover pays cash, funds reinvest in their remaining holdings in proportion to existing weights. They show no preference for stocks that closely track the acquired company.
 
 <details>
 <summary>Abstract</summary>
@@ -36,63 +45,15 @@ Contrary to standard portfolio choice models, institutional equity investors do 
 </div>
 </details>
 
-[Replication package](https://github.com/francesconicolai/substitution-in-equity-portfolios)
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781358) &nbsp; &middot; &nbsp; [Replication](https://github.com/francesconicolai/substitution-in-equity-portfolios)
 
-### [How Big Can Mechanical Rebalancing Get?](https://papers.ssrn.com/abstract=6328819)
-
-(with [Simona Risteska](https://risteskasimona.github.io))
-
-How big can a sector of mechanical rebalancers get before the market is manipulable? We derive an implementable test from the disclosed rule and a market-impact estimate alone, and apply it to volatility-controlled indices in structured products and indexed annuities: safe capacity is below 0.11 days of average daily volume (about 0.09% of the underlying market), and at one day of volume the no-manipulation condition fails in 81-98% of stress states.
-
-<details>
-<summary>Abstract</summary>
-<div style="text-align: justify">
-How large can a mechanically rebalancing sector grow before its own trading makes the market manipulable? Price manipulation is normally unprofitable because moving a price requires trading, and the trader's own market impact makes the round trip lose money. Backward-looking rules such as volatility targeting, margin, and value-at-risk limits break this protection. By mapping today's prices into tomorrow's required trades, they allow a trader to move today's price, change the rule's trigger, and then unwind into the predictable forced trades that result, profiting at the constrained sector's expense. A market can therefore pass the standard no-manipulation test and still allow a profitable round trip. The additional restriction created by this feedback provides a capacity test: given the disclosed rule and an estimate of market impact, it identifies the largest size the sector can reach before manipulation becomes possible. For volatility-managed portfolios, that size is small: below 0.11 days of average trading volume, or about 0.09% of the underlying market. At one day of trading volume, a profitable round trip exists in 84% of stress states, with a median annual return of 11%, rising to 61% at five days of trading volume. Fragility is greatest in calm markets, where the volatility tracked by the rule is easiest to influence.
-</div>
-</details>
-
-### [An Impossibility Theorem for Price-Based Risk Constraints](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6312700)
-
-Risk-sensitive rules that map transaction prices into binding requirements generically create first-order manipulation incentives.
-
-<details>
-<summary>Abstract</summary>
-<div style="text-align: justify">
-Price-based risk rules map sampled transaction prices into measured risk and then into binding requirements. We prove a local impossibility theorem: in reachable binding states with sufficiently strong amplification, no such rule can simultaneously remain (i) risk-sensitive, (ii) preserve liquidity continuity, and (iii) eliminate profitable round-trip manipulation. Unlike classic manipulation, the mechanism does not require large trades, large price moves, or making a slack constraint bind. A small trade can alter the prices used by the rule, tighten requirements, induce predictable forced selling, and then be reversed profitably. The result holds with continuous trading between discrete measurement and reset dates and survives strategic responses by constrained investors. Fragility is greatest when realized risk is low.
-</div>
-</details>
-
-### [Contagion in The Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP.pdf)
-
-CLO constraints trigger forced sales that depress secondary-market prices and transmit shocks into primary-market borrowing costs.
-
-<details>
-<summary>Abstract</summary>
-<div style="text-align: justify">
-Collateralized Loan Obligations (CLOs) spread shocks in the market for leveraged loans. I document that, in order to satisfy constraints based on the par value of their assets, CLOs become forced sellers of high quality securities when hit by negative shocks to otherwise unrelated securities. Loans sold for non fundamental reasons trade at depressed prices for up to nine months after the shock. The effect cannot be explained by selection on ex-ante or ex-post loan characteristics. A large fraction of the dislocation in secondary markets is transmitted to the market of issuance: shocked companies due to refinance their loans substitute away from institutional tranches towards other types of securities. The substitution is imperfect causing an increase in the cost of borrowing.
-</div>
-</details>
-
-[Appendix](https://francesconicolai.github.io/papers/JMP_Appendix.pdf)
-
-### [Biased Beliefs and Institutional Overcrowding](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5024961)
-
-(with [Simona Risteska](https://risteskasimona.github.io))
-
-Overcrowding in leveraged loans is explained by misbeliefs about peers’ actions, identified via a structural entry model with exclusion restrictions.
-
-<details>
-<summary>Abstract</summary>
-<div style="text-align: justify">
-Understanding the determinants of overcrowding behaviour is challenging due to the difficulty in measuring investor beliefs and preferences. This paper addresses this challenge by exploring the dynamics of investor behaviour within the leveraged loan market. Our major findings reveal that overcrowding among institutional investors in this market is driven by incorrect beliefs about their peers’ actions rather than unobservable asset characteristics or positive spillovers across investors. Using a structural model of entry, along with exclusion restrictions and instrumental variables, we assess the accuracy of investor beliefs regarding their peers’ investment decisions. Our findings refute the hypothesis of unbiased beliefs, indicating that overcrowding is driven by investors’ incorrect assumptions about peer behaviour. Additionally, we recover the out-of-equilibrium beliefs of investors, providing insights into the determinants of their investment choices. These insights have significant implications for understanding market dynamics and quantifying the effect of overcrowding on asset prices.
-</div>
-</details>
+## Beliefs and Investor Behaviour
 
 ### [First Impressions and the Origins of Disagreement: Evidence from the Mutual Fund Industry](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3301279)
 
-(with [Simona Risteska](https://risteskasimona.github.io))
+*With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
 
-We invert mutual-fund portfolios to recover managers' perceived expected returns and trace a large non-fundamental component of disagreement to the timing of each manager's first purchase of a stock. The dispersion of those first impressions is the largest component of professional disagreement that we measure, at eight times the dispersion in analyst forecasts. The first-impression effect follows managers across funds. Managers whose first impressions differ more trade more against one another, especially around earnings announcements, when they are responding to the same public news.
+Mutual fund managers who first bought a stock at different times often disagree about its prospects. These differences predict trading in opposite directions after the same earnings announcement.
 
 <details>
 <summary>Abstract</summary>
@@ -101,11 +62,75 @@ What generates disagreement among sophisticated investors? We invert mutual-fund
 </div>
 </details>
 
-[Replication package](https://github.com/francesconicolai/first-impressions-disagreement)
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3301279) &nbsp; &middot; &nbsp; [Replication](https://github.com/francesconicolai/first-impressions-disagreement)
+
+### [Biased Beliefs and Institutional Overcrowding](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5024961)
+
+*With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
+
+Institutions crowd into the same leveraged loans because they misjudge what other investors will do.
+
+<details>
+<summary>Abstract</summary>
+<div style="text-align: justify">
+Understanding the determinants of overcrowding behaviour is challenging due to the difficulty in measuring investor beliefs and preferences. This paper addresses this challenge by exploring the dynamics of investor behaviour within the leveraged loan market. Our major findings reveal that overcrowding among institutional investors in this market is driven by incorrect beliefs about their peers’ actions rather than unobservable asset characteristics or positive spillovers across investors. Using a structural model of entry, along with exclusion restrictions and instrumental variables, we assess the accuracy of investor beliefs regarding their peers’ investment decisions. Our findings refute the hypothesis of unbiased beliefs, indicating that overcrowding is driven by investors’ incorrect assumptions about peer behaviour. Additionally, we recover the out-of-equilibrium beliefs of investors, providing insights into the determinants of their investment choices. These insights have significant implications for understanding market dynamics and quantifying the effect of overcrowding on asset prices.
+</div>
+</details>
+
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5024961)
+
+## Market Structure and Asset Pricing
+
+### [How Big Can Mechanical Rebalancing Get?](https://papers.ssrn.com/abstract=6328819)
+
+*With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
+
+We estimate that volatility-controlled indices can become vulnerable to manipulation even when they manage less than 0.1% of the underlying market.
+
+<details>
+<summary>Abstract</summary>
+<div style="text-align: justify">
+How large can a mechanically rebalancing sector grow before its own trading makes the market manipulable? Price manipulation is normally unprofitable because moving a price requires trading, and the trader's own market impact makes the round trip lose money. Backward-looking rules such as volatility targeting, margin, and value-at-risk limits break this protection. By mapping today's prices into tomorrow's required trades, they allow a trader to move today's price, change the rule's trigger, and then unwind into the predictable forced trades that result, profiting at the constrained sector's expense. A market can therefore pass the standard no-manipulation test and still allow a profitable round trip. The additional restriction created by this feedback provides a capacity test: given the disclosed rule and an estimate of market impact, it identifies the largest size the sector can reach before manipulation becomes possible. For volatility-managed portfolios, that size is small: below 0.11 days of average trading volume, or about 0.09% of the underlying market. At one day of trading volume, a profitable round trip exists in 84% of stress states, with a median annual return of 11%, rising to 61% at five days of trading volume. Fragility is greatest in calm markets, where the volatility tracked by the rule is easiest to influence.
+</div>
+</details>
+
+[SSRN](https://papers.ssrn.com/abstract=6328819)
+
+### [An Impossibility Theorem for Price-Based Risk Constraints](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6312700)
+
+*Working paper*
+
+When price changes trigger sufficiently strong trading responses, a binding risk rule cannot simultaneously respond to risk, preserve continuous liquidity and prevent profitable manipulation.
+
+<details>
+<summary>Abstract</summary>
+<div style="text-align: justify">
+Price-based risk rules map sampled transaction prices into measured risk and then into binding requirements. We prove a local impossibility theorem: in reachable binding states with sufficiently strong amplification, no such rule can simultaneously remain (i) risk-sensitive, (ii) preserve liquidity continuity, and (iii) eliminate profitable round-trip manipulation. Unlike classic manipulation, the mechanism does not require large trades, large price moves, or making a slack constraint bind. A small trade can alter the prices used by the rule, tighten requirements, induce predictable forced selling, and then be reversed profitably. The result holds with continuous trading between discrete measurement and reset dates and survives strategic responses by constrained investors. Fragility is greatest when realized risk is low.
+</div>
+</details>
+
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6312700)
+
+### [Contagion in the Market for Leveraged Loans](https://francesconicolai.github.io/papers/JMP.pdf)
+
+*Working paper*
+
+When collateralised loan obligations face binding constraints, they sell loans at depressed prices. The effects reach borrowers, who pay more to raise new funds.
+
+<details>
+<summary>Abstract</summary>
+<div style="text-align: justify">
+Collateralized Loan Obligations (CLOs) spread shocks in the market for leveraged loans. I document that, in order to satisfy constraints based on the par value of their assets, CLOs become forced sellers of high quality securities when hit by negative shocks to otherwise unrelated securities. Loans sold for non fundamental reasons trade at depressed prices for up to nine months after the shock. The effect cannot be explained by selection on ex-ante or ex-post loan characteristics. A large fraction of the dislocation in secondary markets is transmitted to the market of issuance: shocked companies due to refinance their loans substitute away from institutional tranches towards other types of securities. The substitution is imperfect causing an increase in the cost of borrowing.
+</div>
+</details>
+
+[Paper (PDF)](https://francesconicolai.github.io/papers/JMP.pdf) &nbsp; &middot; &nbsp; [Appendix](https://francesconicolai.github.io/papers/JMP_Appendix.pdf)
 
 ### [The Shape of the Pricing Kernel](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382)
 
-The Hansen-Jagannathan bound assumes that some traded portfolio can be perfectly negatively correlated with the SDF. A necessary and sufficient distributional bound removes this assumption and exposes pricing failures in rare-disaster SDFs that the Hansen-Jagannathan bound cannot detect.
+*Working paper*
+
+A test based on the full distribution of the stochastic discount factor detects pricing errors that a variance bound misses.
 
 <details>
 <summary>Abstract</summary>
@@ -114,13 +139,15 @@ The Hansen-Jagannathan bound is tight only when a traded portfolio can attain a 
 </div>
 </details>
 
-[Conversation with Gemini 4 Neon](https://github.com/francesconicolai/shape-of-the-pricing-kernel/blob/main/conversation_transcript.md) \| [Replication package](https://github.com/francesconicolai/shape-of-the-pricing-kernel)
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771382) &nbsp; &middot; &nbsp; [Replication](https://github.com/francesconicolai/shape-of-the-pricing-kernel)
 
-## Work in Progress
+## Housing and Household Finance
 
-### [Do House Prices Measure Housing Services?](https://francesconicolai.github.io/research/)
+### Do House Prices Measure Housing Services?
 
-(with [Simona Risteska](https://risteskasimona.github.io))
+*With [Simona Risteska](https://risteskasimona.github.io) &middot; Work in progress*
+
+We ask whether differences in house prices across properties reflect differences in the rental value of the housing services they provide.
 
 <details>
 <summary>Abstract</summary>
@@ -129,14 +156,11 @@ No.
 </div>
 </details>
 
-[Replication package](https://github.com/francesconicolai/do-house-prices-measure-housing-services)
-
-
 ### [Living on the Edge: the Salience of Property Taxes in the UK Housing Market](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3381519)
 
-(with [Marco Pelosi](https://marcopelosi.github.io/) and [Simona Risteska](https://risteskasimona.github.io))
+*With [Marco Pelosi](https://marcopelosi.github.io/) and [Simona Risteska](https://risteskasimona.github.io) &middot; Work in progress*
 
-A London-borough border discontinuity shows deferred property taxes are weakly capitalized relative to upfront taxes, implying large discounting or limited salience.
+Across London borough boundaries, house prices respond much less to future property taxes than to taxes due at purchase.
 
 <details>
 <summary>Abstract</summary>
@@ -145,8 +169,8 @@ Taxes that happen concurrently with the purchase are more salient than deferred 
 </div>
 </details>
 
-### [Explaining Search Patterns in the Residential Housing Market](https://francesconicolai.github.io/research/)
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3381519)
 
-(with [Simona Risteska](https://risteskasimona.github.io))
+### Explaining Search Patterns in the Residential Housing Market
 
-
+*With [Simona Risteska](https://risteskasimona.github.io) &middot; Work in progress*
