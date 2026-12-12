@@ -8,11 +8,22 @@ description: "Research on institutional portfolios, investor beliefs, market str
 {% include base_path %}
 
 <style>
-.archive h3 { margin-top: 1.85em; margin-bottom: .35em; }
-.archive h2 { margin-top: 2em; padding-bottom: .35em; border-bottom: 1px solid #dbe2ea; }
-.archive details { margin-bottom: .6em; }
+.archive h2 {
+  margin-top: 2em;
+  padding-bottom: .35em;
+  border-bottom: 2px solid #193956;
+}
+.archive h3 { margin: 1em 0 .35em; }
+.archive p + h3, .archive details + h3 {
+  margin-top: 1.4em;
+  padding-top: 1.4em;
+  border-top: 1px solid #bccbd6;
+}
+.archive h3 + p, .archive h3 + p + p { margin-bottom: .65em; }
+.archive details { margin-bottom: .35em; }
 .archive summary { cursor: pointer; color: #193956; }
 .archive details[open] summary { margin-bottom: .6em; }
+.archive details + p { margin-top: 0; }
 </style>
 
 ## Institutional Portfolios and Asset Demand
