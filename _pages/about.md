@@ -8,9 +8,9 @@ redirect_from:
   - /about.html
 ---
 {% include base_path %}
-I am an Assistant Professor in Finance at BI Norwegian Business School in Oslo.
+I am an Assistant Professor of Finance at BI Norwegian Business School in Oslo. I received my PhD in Finance from the London School of Economics.
 
-**Research Interests:** Asset Pricing, Behavioural Finance, Financial Intermediation, and Market Microstructure.
+I study how institutional investors form beliefs, choose portfolios and move asset prices. My research combines economic theory with data on holdings and trades to understand which assets investors consider, how they respond to new information and when their trading makes markets fragile.
 
 ## Selected Research
 
