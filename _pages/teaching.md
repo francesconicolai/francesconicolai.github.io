@@ -5,13 +5,10 @@ permalink: /teaching/
 author_profile: true
 ---
 
-## Teaching 
 ### BI Norwegian Business School
-- GRA6291, Mergers and Acquisitions
-- GRA6540, Applied Finance
-- GRA6292, International Corporate Finance
+- Mergers and Acquisitions (GRA6291)
+- Applied Finance (GRA6540)
+- International Corporate Finance (GRA6292)
 
 ### London School of Economics and Political Science
-- FM445, Portfolio Management
-
-
+- Portfolio Management (FM445)
