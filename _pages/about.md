@@ -10,7 +10,8 @@ redirect_from:
 {% include base_path %}
 I am an Assistant Professor of Finance at BI Norwegian Business School in Oslo. I received my PhD in Finance from the London School of Economics.
 
-I study how institutional investors form beliefs, choose portfolios and move asset prices. My research combines economic theory with data on holdings and trades to understand which assets investors consider, how they respond to new information and when their trading makes markets fragile.
+I study how institutional investors form beliefs, choose portfolios and affect asset prices. My research combines economic theory with empirical work with the goal of understanding how investors respond to new information, how their trades affect prices, when they make markets fragile, and how their cognitive or institutional limits affect markets.
+
 
 ## Selected Research
 
