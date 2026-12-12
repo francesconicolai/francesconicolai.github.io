@@ -36,7 +36,8 @@ Institutional portfolios are sparse. Standard asset-demand systems treat zero we
 
 *With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
 
-When a takeover pays cash, funds reinvest in their remaining holdings in proportion to existing weights. They show no preference for stocks that closely track the acquired company.
+We systematically study how investors substitute across equities by examining their substitution patterns when they receive cash following an all-cash takeover. We find that, at the intensive margin, they scale their portfolios proportionally, with no consideration for risk. This behaviour is close to IIA in logit demand systems. At the extensive margin, they behave as if they have a fixed number of slots to fill. These findings have implications for the estimation of asset demand systems.
+
 
 <details>
 <summary>Abstract</summary>
@@ -53,7 +54,7 @@ Contrary to standard portfolio choice models, institutional equity investors do 
 
 *With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
 
-Mutual fund managers who first bought a stock at different times often disagree about its prospects. These differences predict trading in opposite directions after the same earnings announcement.
+Mutual fund managers who first bought a stock at different times often disagree about its expected returns. These differences predict trading in opposite directions after the same earnings announcement.
 
 <details>
 <summary>Abstract</summary>
@@ -68,7 +69,7 @@ What generates disagreement among sophisticated investors? We invert mutual-fund
 
 *With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
 
-Institutions crowd into the same leveraged loans because they misjudge what other investors will do.
+Institutions crowd into the same leveraged loans because they wrongly judge what other investors will do. 
 
 <details>
 <summary>Abstract</summary>
@@ -100,7 +101,7 @@ How large can a mechanically rebalancing sector grow before its own trading make
 
 *Working paper*
 
-When price changes trigger sufficiently strong trading responses, a binding risk rule cannot simultaneously respond to risk, preserve continuous liquidity and prevent profitable manipulation.
+When price changes trigger sufficiently strong trading responses, a binding risk rule cannot simultaneously respond to risk, preserve continuous liquidity and prevent profitable manipulation. Therefore risk-sensitive margin rules cannot be too sensitive.
 
 <details>
 <summary>Abstract</summary>
@@ -130,7 +131,7 @@ Collateralized Loan Obligations (CLOs) spread shocks in the market for leveraged
 
 *Working paper*
 
-A test based on the full distribution of the stochastic discount factor detects pricing errors that a variance bound misses.
+A test based on the full distribution of the stochastic discount factor detects pricing errors that a variance bound misses. This is the most general bound one can get.
 
 <details>
 <summary>Abstract</summary>
@@ -147,7 +148,7 @@ The Hansen-Jagannathan bound is tight only when a traded portfolio can attain a 
 
 *With [Simona Risteska](https://risteskasimona.github.io) &middot; Work in progress*
 
-We ask whether differences in house prices across properties reflect differences in the rental value of the housing services they provide.
+Across 58 countries, observably identical properties that permanently sells for 10% more rents for only 4% more. Permanent prices and rents share barely half their variance. Owning and renting price two different housing bundles. The common practice of converting house prices into housing services at a fixed yield systematically distorts national accounts, property-tax incidence, wealth returns, and city quality-of-life rankings.
 
 <details>
 <summary>Abstract</summary>
