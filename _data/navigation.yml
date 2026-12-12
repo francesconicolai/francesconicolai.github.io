@@ -3,8 +3,12 @@ main:
   - title: "Research"
     url: /research/
 
+  - title: "Data & Code"
+    url: /data-code/
+
   - title: "Teaching"
-    url: /teaching/    
-    
+    url: /teaching/
+
   - title: "CV"
-    url: /cv/
+    url: /CV/CVFrancesco-Nicolai.pdf
+
