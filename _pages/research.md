@@ -155,18 +155,20 @@ The Hansen-Jagannathan bound is tight only when a traded portfolio can attain a 
 
 ## Housing and Household Finance
 
-### Do House Prices Measure Housing Services?
+### [Do House Prices and Rents Measure the Same Housing Services?](https://github.com/francesconicolai/do-house-prices-measure-housing-services/blob/main/paper/Do_House_Prices_Measure_Housing_Services.pdf)
 
-*With [Simona Risteska](https://risteskasimona.github.io) &middot; Work in progress*
+*With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
 
-Across 58 countries, observably identical properties that permanently sells for 10% more rents for only 4% more. Permanent prices and rents share barely half their variance. Owning and renting price two different housing bundles. The common practice of converting house prices into housing services at a fixed yield systematically distorts national accounts, property-tax incidence, wealth returns, and city quality-of-life rankings.
+Across 58 countries, an observably identical property that permanently sells for 10% more rents for only 4% more. Permanent prices and rents share barely half their variance. Owning and renting price two different housing bundles. The common practice of converting house prices into housing services at a fixed yield systematically distorts national accounts, property-tax incidence, wealth returns, and city quality-of-life rankings.
 
 <details>
 <summary>Abstract</summary>
 <div style="text-align: justify">
-No.
+No. If they did, under common user costs, a property's market rent would rise one-for-one with its market price, and permanent prices and rents would rank homes along a single index. Using same-property rents and prices in England and Wales alongside 45 standardised datasets across 58 countries, and removing transaction noise with repeat-sale and administrative instruments, we show that the elasticity of market rents with respect to permanent sale prices is only 0.41 (0.34 to 0.60 globally). The rent-to-value elasticity falls as the comparison tightens from regions to observably identical neighbours. Permanent prices and rents share only half of their variance, implying that buyers value attributes orthogonal to those priced in rents. Expected appreciation, operating costs, risk, and financing costs account for only a small minority of the gap; for houses, the wedge reflects tenure-specific ownership value capitalised by marginal owner-occupiers and disappears in investor-dominated markets. Treating house prices as proportional to rental services inflates US imputed rent by 13% to 28%, masks the progressivity of US property taxes, more than triples the wealth-decile gap in pecuniary housing returns, and overstates cross-city quality-of-life dispersion by a fifth to a third.
 </div>
 </details>
+
+[Paper (PDF)](https://github.com/francesconicolai/do-house-prices-measure-housing-services/blob/main/paper/Do_House_Prices_Measure_Housing_Services.pdf) &nbsp; &middot; &nbsp; [Replication](https://github.com/francesconicolai/do-house-prices-measure-housing-services)
 
 ### [Living on the Edge: the Salience of Property Taxes in the UK Housing Market](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3381519)
 
