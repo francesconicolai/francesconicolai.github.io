@@ -5,7 +5,7 @@ permalink: /data-code/
 author_profile: true
 ---
 
-Each link opens a replication package on GitHub. See the repository README for instructions and data requirements.
+Links to the replication package. See the repository README for instructions.
 
 - [Inattentive Asset Demand Systems](https://github.com/francesconicolai/inattentive-asset-demand-systems)
 - [Substitution in Equity Portfolios](https://github.com/francesconicolai/substitution-in-equity-portfolios)
