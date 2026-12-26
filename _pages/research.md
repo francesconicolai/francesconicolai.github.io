@@ -155,7 +155,7 @@ The Hansen-Jagannathan bound is tight only when a traded portfolio can attain a 
 
 ## Housing and Household Finance
 
-### [Do House Prices and Rents Measure the Same Housing Services?](https://github.com/francesconicolai/do-house-prices-measure-housing-services/blob/main/paper/Do_House_Prices_Measure_Housing_Services.pdf)
+### [Do House Prices and Rents Measure the Same Housing Services?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7828398)
 
 *With [Simona Risteska](https://risteskasimona.github.io) &middot; Working paper*
 
@@ -168,7 +168,7 @@ No. If they did, under common user costs, a property's market rent would rise on
 </div>
 </details>
 
-[Paper (PDF)](https://github.com/francesconicolai/do-house-prices-measure-housing-services/blob/main/paper/Do_House_Prices_Measure_Housing_Services.pdf) &nbsp; &middot; &nbsp; [Replication](https://github.com/francesconicolai/do-house-prices-measure-housing-services)
+[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7828398) &nbsp; &middot; &nbsp; [Replication](https://github.com/francesconicolai/do-house-prices-measure-housing-services)
 
 ### [Living on the Edge: the Salience of Property Taxes in the UK Housing Market](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3381519)
 
